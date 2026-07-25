@@ -39,3 +39,10 @@ border: 0;
  display: flex;
  justify-content: space-between;
 }
+
+@media (max-width: 768px) {
+ .card-container {
+   flex-direction: column;
+   align-items: center;
+ }
+}
