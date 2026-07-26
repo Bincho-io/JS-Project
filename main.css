@@ -35,10 +35,6 @@ border: 0;
  padding: 1rem;
  background-color: #fff;
 }
-.card-footer {
- display: flex;
- justify-content: space-between;
-}
 
 @media (max-width: 768px) {
  .card-container {
