@@ -25,13 +25,18 @@ h3 {
   margin: 0 auto;
   width: calc(100% - 64px);
   box-sizing: border-box;
+  padding: 32px 0;
 }
 
 /* products */
 
+.products {
+  margin-top: 32px;
+}
+
 .products ul {
   list-style: none;
-  margin: 0;
+  margin: 32px 0 0;
   padding: 0;
   display: flex;
   gap: 32px;
@@ -48,10 +53,15 @@ h3 {
   height: auto;
 }
 
+.products h3 {
+  margin-top: 8px;
+}
+
 /* footer */
 
 footer {
   text-align: center;
+  margin-top: 32px;
 }
 
 small {
