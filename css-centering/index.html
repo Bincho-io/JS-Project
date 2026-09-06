@@ -10,7 +10,131 @@
 </head>
 
 <body>
+  <h1>CSS Centering</h1>
+  <h2><a href="../">Home</a></h2>
+  <hr>
+  <h2>Inline elements horizontal centering</h2>
+  <style>
+    .inline-center {
+      text-align: center;
+      border: 3px solid green;
+    }
+  </style>
 
+  <div class="inline-center">
+    Lorem ipsum dolor sit amet consectetur adipisicing elit.<br>Magnam nesciunt consequuntur possimus iste officia autem
+    sit dicta molestias.
+  </div>
+
+  <h2>Block elements horizontal centering</h2>
+  <style>
+    .block-center {
+      border: 3px solid green;
+    }
+
+    .block-center>* {
+      margin: 0 auto;
+      border: 1px black solid;
+    }
+
+    .block {
+      width: 50%;
+    }
+  </style>
+
+  <div class="block-center">
+    <div class="block">Lorem ipsum dolor sit amet consectetur adipisicing elit.</div>
+    <div class="block">Magnam nesciunt consequuntur possimus iste officia autem sit dicta molestias.</div>
+  </div>
+
+  <h2>Flexbox - Horizontal Centering</h2>
+
+  <style>
+    .flex-h-center {
+      display: flex;
+      justify-content: center;
+      height: 100px;
+      border: 3px solid green;
+    }
+  </style>
+
+  <div class="flex-h-center">
+    <p>horizontally centered</p>
+  </div>
+
+  <h2>Flexbox - Vertical Centering</h2>
+
+  <style>
+    .flex-v-center {
+      display: flex;
+      align-items: center;
+      height: 100px;
+      border: 3px solid green;
+    }
+  </style>
+
+  <div class="flex-v-center">
+    <p>vertically centered</p>
+  </div>
+  <h2>Flexbox - Horizontal and Vertical Centering</h2>
+
+  <style>
+    .flex-hv-center {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100px;
+      border: 3px solid green;
+    }
+  </style>
+
+  <div class="flex-hv-center">
+    <p>horizontally and vertically centered</p>
+  </div>
+
+  <h2>Grid - Horizontal Centering</h2>
+
+  <style>
+    .grid-h-center {
+      display: grid;
+      justify-items: center;
+      height: 100px;
+      border: 3px solid green;
+    }
+  </style>
+
+  <div class="grid-h-center">
+    <p>horizontally centered</p>
+  </div>
+  <h2>Grid - Vertical Centering</h2>
+
+  <style>
+    .grid-v-center {
+      display: grid;
+      align-content: center;
+      height: 100px;
+      border: 3px solid green;
+    }
+  </style>
+
+  <div class="grid-v-center">
+    <p>vertically centered</p>
+  </div>
+  <h2>Grid - Horizontal and Vertical Centering</h2>
+
+  <style>
+    .grid-hv-center {
+      display: grid;
+      justify-items: center;
+      align-content: center;
+      height: 100px;
+      border: 3px solid green;
+    }
+  </style>
+
+  <div class="grid-hv-center">
+    <p>horizontally and vertically centered</p>
+  </div>
 </body>
 
 </html>
